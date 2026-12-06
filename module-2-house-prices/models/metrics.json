@@ -1,0 +1,75 @@
+{
+  "models": {
+    "Linear Regression": {
+      "rmse_log": 0.12467044466192263,
+      "mae_log": 0.08780052804066685,
+      "r2_log": 0.9167105866073575,
+      "rmse_real": 22522.333689578012,
+      "mae_real": 15119.91906150162,
+      "r2_real": 0.9338678041685632,
+      "cv_rmse_log": 0.1367738387699487,
+      "parameters": {},
+      "train_time_sec": 0.05711793899536133,
+      "search_time_sec": 0.40314649999982066
+    },
+    "Ridge": {
+      "rmse_log": 0.1350208696597061,
+      "mae_log": 0.08859996969699674,
+      "r2_log": 0.902306743126407,
+      "rmse_real": 22306.362477287523,
+      "mae_real": 14937.996122933271,
+      "r2_real": 0.9351300331266339,
+      "cv_rmse_log": 0.11610056058511606,
+      "parameters": {
+        "reg__alpha": 100.0
+      },
+      "train_time_sec": 0.050672054290771484,
+      "search_time_sec": 2.215513249999958
+    },
+    "Lasso": {
+      "rmse_log": 0.13276057695799195,
+      "mae_log": 0.08538085375806878,
+      "r2_log": 0.9055501986914885,
+      "rmse_real": 22078.70771847428,
+      "mae_real": 14480.239140730402,
+      "r2_real": 0.936447378983562,
+      "cv_rmse_log": 0.11092503803670621,
+      "parameters": {
+        "reg__alpha": 0.004
+      },
+      "train_time_sec": 0.08110904693603516,
+      "search_time_sec": 6.284860125000023,
+      "n_features_selected": 76,
+      "n_features_dropped": 148
+    },
+    "ElasticNet": {
+      "rmse_log": 0.13274349936637728,
+      "mae_log": 0.08541219615453909,
+      "r2_log": 0.905574496136252,
+      "rmse_real": 22013.138334122392,
+      "mae_real": 14463.873893869477,
+      "r2_real": 0.9368242958346208,
+      "cv_rmse_log": 0.11087816982258021,
+      "parameters": {
+        "reg__alpha": 0.008,
+        "reg__l1_ratio": 0.5
+      },
+      "train_time_sec": 0.09457898139953613,
+      "search_time_sec": 14.52834166699995
+    }
+  },
+  "best_model": "ElasticNet",
+  "bonus": {
+    "random_forest": {
+      "rmse_log": 0.14475345205942783,
+      "r2_log": 0.8877152838557295,
+      "train_time_sec": 0.8562717079998947
+    }
+  },
+  "train_rows": 1166,
+  "holdout_rows": 292,
+  "removed_ids": [
+    524,
+    1299
+  ]
+}
