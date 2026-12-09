@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | 1 | Titanic · EDA и бинарная классификация | ✅ Готов | [Модуль 1](module-1-titanic/) |
 | 2 | House Prices · предобработка и регрессия | ✅ Готов | [Модуль 2](module-2-house-prices/) |
-| 3 | Customer Churn · ансамблевые методы | Ожидается | — |
+| 3 | Customer Churn · ансамблевые методы | ✅ Готов | [Модуль 3](module-3-churn/) |
 
 ## Результаты
 
@@ -18,3 +18,4 @@
 | --- | --- | --- | --- |
 | 1 | Logistic Regression | ROC-AUC 0,8551 | 28.11.2026 |
 | 2 | ElasticNet (по CV) | R² (log) 0,9056 | 06.12.2026 |
+| 3 | LightGBM (Optuna) | ROC-AUC 0,8486 | 09.12.2026 |
